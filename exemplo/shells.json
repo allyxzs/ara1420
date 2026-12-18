@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "name": "LEO 550 km",
+      "alt_km": 550,
+      "count": 4200,
+      "thickness_km": 100
+    },
+    {
+      "name": "LEO 800 km",
+      "alt_km": 800,
+      "count": 6100,
+      "thickness_km": 150
+    },
+    {
+      "name": "MEO 20200 km",
+      "alt_km": 20200,
+      "count": 900,
+      "thickness_km": 2000
+    },
+    {
+      "name": "GEO 35786 km",
+      "alt_km": 35786,
+      "count": 1100,
+      "thickness_km": 300
+    }
+  ]
+}
